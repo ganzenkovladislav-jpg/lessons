@@ -1,0 +1,556 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    color: #333;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.header{
+    background-color: #fff;
+    padding: 20px 0;
+}
+
+.header-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #333;
+}
+
+.nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav li{
+    margin-left: 30px;
+}
+
+.nav a{
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+
+.btn{
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.btn-donate{
+    background-color: #1D2130;
+    color: #fff;
+    border: 1px solid #1D2130;
+}
+
+.hero{
+    background: url('../images/hero-bg.png') no-repeat center center/cover;
+    color: #fff;
+    padding: 100px 0;
+    text-align: left;
+}
+
+.hero-content{
+    max-width: 600px;
+}
+
+.hero-content h1{
+    font-size: 60px;
+    margin-bottom: 30px;
+    line-height: 1.2;
+    color: #fff;
+}
+
+.hero-buttons{
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.btn-primary{
+    background-color: #70C174;
+    color: #1D2130;
+    margin-right: 20px;
+}
+
+.play-video{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+}
+
+.play-video img{
+    margin-right: 10px;
+}
+
+.hero-stats{
+    display: flex;
+    align-items: center;
+}
+
+.hero-stats {
+    margin: 0;
+}
+
+.hero-stats span {
+    width: 1px;
+    height: 30px;
+    background-color: #fff;
+    margin: 0 40px;
+}
+
+.about-us {
+    padding: 100px 0;
+    background-color: #EFF7F2;
+}
+
+.about-us-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-us-text {
+    flex: 1;
+}
+
+.about-us-text span {
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.about-us-text h2 {
+    font-size: 48px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.about-us-text p {
+    background-color: #70C174;
+    color: #1D2130;
+    border: 1px solid #70C174;
+}
+
+.about-us-video {
+    flex: 1;
+    position: relative;
+}
+
+.about-us-video img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.play-button-large {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.supporters {
+    padding-bottom: 100px;
+    background-color: #EFF7F2;
+    text-align: center;
+}
+
+.supporters p {
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: bold;
+}
+
+.logos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.what-we-do {
+    padding: 100px 0;
+}
+
+.what-we-do-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.what-we-do-text {
+    flex: 1;
+}
+
+.what-we-do-text span {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.what-we-do-text h2 {
+    font-size: 48px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.what-we-do-text p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.what-we-do-text ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.what-we-do-text li {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.icon-box {
+    background-color: #70C174;
+    padding: 10px;
+    border-radius: 4px;
+    height: fit-content;
+}
+
+.what-we-do-text li h3 {
+    margin: 0 0 10px 0;
+}
+
+.what-we-do-text li p {
+    margin: 0;
+    color: #555;
+}
+
+.what-we-do-image {
+    flex: 1;
+}
+
+.what-we-do-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.projects {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.projects span {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.projects h2 {
+    font-size: 48px;
+    margin-top: 0;
+    margin-bottom: 40px;
+    max-width: 60px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.projects-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    position: relative;
+}
+
+.projects-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.projects-card .card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 8));
+}
+
+.project-card h3 {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    margin-bottom: 20px;
+}
+
+.btn-tertiary {
+    background-color: #70C174;
+    color: #1d2130;
+}
+
+
+.donations {
+    background-color: #1D2130;
+    color: #fff;
+    padding: 100px 0;
+}
+
+.donations-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.donations-text {
+    flex: 1;
+}
+
+.donations-text h2 {
+    font-size: 48px;
+    margin-bottom: 0;
+}
+
+.donations-text p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.donations-legend {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.donations-legend li {
+    display: flex;
+    align-items: center;
+}
+
+.dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.dot-green {background-color: #70C174;}
+.dot-light-green {background-color: #acd9b2;}
+.dot-yellow {background-color: #F5d254;}
+.dot-purple {background-color: #BEB4E5;}
+.dot-pink {background-color: #F2A2A9;}
+
+.donations-chart {
+    flex: 1;
+    text-align: right;
+}
+
+.cta {
+    background: url("https://picsum.photos/seed/wind/1920/400") no-repeat center center/cover;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 48px;
+    color: #fff;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+}
+
+.cta-buttons .btn-primary {
+    margin-right: 20px;
+}
+
+.btn-light {
+    background-color: #fff;
+    color: #1D2130;
+}
+
+.news {
+    padding: 100px 0;
+}
+
+.news h2 {
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.news-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.news-card h3 {
+    font-size: 20px;
+}
+
+.news-card p {
+    color: #555;
+}
+
+.events {
+    padding-bottom: 100px;
+}
+
+.events h2 {
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.events-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.event-item {
+    background-color: #BEB4E5;
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.event-date span {
+    display: block;
+    text-align: center;
+}
+
+.event-date span:first-child {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.event-details p {
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.event-details h3 {
+    font-size: 24px;
+    margin: 10px 0 0 0;
+}
+
+.arrow-btn {
+    margin-left: auto;
+    background-color: #fff;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer {
+    background-color: #1D2130;
+    color: #fff;
+    padding: 60px 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.5fr;
+    gap: 40px;
+}
+
+.footer .logo {
+    color: #fff;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-links h4 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+.footer-subscribe h4 {
+    font-size: 24px;
+}
+
+.footer-subscribe form {
+    margin-top: 20px;
+    display: flex;
+}
+
+.footer-subscribe input {
+    flex-grow: 1;
+    padding: 15px;
+    border: 1px solid #555;
+    background-color: transparent;
+    color: #fff;
+    border-radius: 4px 0 0 4px;
+}
+
+.footer-subscribe .btn {
+    background-color: #fff;
+    color: #1D2130;
+    border-radius: 0 4px 4px 0;
+    border: 0;
+    cursor: pointer;
+}
